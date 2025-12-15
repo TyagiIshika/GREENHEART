@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GreenHeart </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+
+  <aside class="sidebar">
+    <h2> GreenHeart</h2>
+    <button class="new-chat" id="newChatBtn">+ New Chat</button>
+
+    <div class="history" id="historyList">
+      <div class="chat-item active">Feeling low</div>
+      <div class="chat-item">Anxiety talk</div>
+      <div class="chat-item">Late night</div>
+    </div>
+  </aside>
+
+  <main class="chat-area">
+
+    <header class="chat-header">
+      <h3>Your emotional support garden</h3>
+    </header>
+
+    <div class="chat-box" id="chatBox">
+      <div class="message bot">
+        Hi Ishi, I’m GreenHeart.  
+        You can talk to me freely.
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input
+        id="userInput"
+        type="text"
+        placeholder="Type gently… "
+      />
+      <button id="sendBtn">➤</button>
+    </div>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
